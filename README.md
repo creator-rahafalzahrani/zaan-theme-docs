@@ -1,4 +1,4 @@
-# دليل ثيم زان | Zaan Theme Guide
+# دليل ثيم زان | Zan Theme Guide
 
 ثيم متجر لسلة مصمم لشركات التكسيات الخشبية والديكور الداخلي. هذا الدليل يشرح كيف تفعّل ألوان زان وتعدّل أقسام الصفحة الرئيسية.
 
@@ -41,6 +41,6 @@
 
 ## English summary
 
-- **Colours:** Store design → Colour scheme → **Zaan** (olive `#899a70`, cream `#fffff5`, text `#2a2419`; top bar and footer `#393222`).
-- **Home blocks:** Zaan | Hero (up to 6 slides, falls back to Zaan room photos), Zaan | Values (up to 6 items), Zaan | Renew a part (system story with an editable cost comparison).
+- **Colours:** Store design → Colour scheme → **Zan** (olive `#899a70`, cream `#fffff5`, text `#2a2419`; top bar and footer `#393222`).
+- **Home blocks:** Zan | Hero (up to 6 slides, falls back to Zan room photos), Zan | Values (up to 6 items), Zan | Renew a part (system story with an editable cost comparison).
 - **Products:** regular Salla products; use product options for colour or filler type. Cart, checkout and shipping use Salla's standard flow.
